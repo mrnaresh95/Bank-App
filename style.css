@@ -1,0 +1,106 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+
+/* Container */
+body {
+  background: linear-gradient(135deg, #1d3557, #457b9d);
+  color: #333;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  min-height: 100vh;
+  padding: 40px;
+}
+
+
+.container {
+  background: #fff;
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.15);
+  width: 420px;
+}
+
+
+/* Headings */
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 28px;
+  color: #1d3557;
+}
+
+
+h2 {
+  margin: 20px 0 10px;
+  font-size: 20px;
+  color: #457b9d;
+}
+
+
+/* Inputs */
+input {
+  width: 100%;
+  padding: 10px;
+  margin: 6px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 14px;
+  transition: 0.2s;
+}
+
+
+input:focus {
+  border-color: #1d3557;
+  outline: none;
+  box-shadow: 0px 0px 6px rgba(29, 53, 87, 0.3);
+}
+
+
+/* Buttons */
+button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 8px;
+  border: none;
+  border-radius: 12px;
+  background: #1d3557;
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+button:hover {
+  background: #457b9d;
+}
+
+
+/* Accounts List */
+#accountsList {
+  margin-top: 15px;
+}
+
+
+.account {
+  font-weight: 100;
+  background: #f1f6f9;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 12px;
+  border-left: 5px solid #1d3557;
+  transition: 0.2s;
+}
+
+
+.account:hover {
+  transform: translateX(4px);
+  background: #e9f2f9;
+}
